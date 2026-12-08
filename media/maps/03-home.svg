@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="615" viewBox="0 0 1100 615" role="img" aria-labelledby="title desc">
+<title id="title">Echo 当前主线 / 03 家</title>
+<desc id="desc">家的 Unity 预制体布局示意，绘制已序列化的房间、连接、隔板与锚点。</desc>
+<rect width="1100" height="615" fill="#edf3f6"/>
+<rect x="22" y="20" width="1056" height="575" rx="22" fill="#fbfdfe" stroke="#ccdae1"/>
+<defs>
+  <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#e6edf1" stroke-width="1"/></pattern>
+</defs>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
+<rect x="52" y="125" width="692" height="374" rx="12" fill="#f5f9fb" stroke="#dae5eb"/>
+<rect x="53" y="126" width="690" height="372" rx="11" fill="url(#grid)"/>
+<rect x="773" y="125" width="273" height="374" rx="12" fill="#f2f7fa" stroke="#dae5eb"/>
+<text x="53.0" y="51.0" font-size="13" font-weight="650" fill="#496476" >当前主线 / 03</text>
+<text x="52.0" y="99.0" font-size="40" font-weight="700" fill="#17364a" >家</text>
+<text x="115.0" y="97.0" font-size="19" font-weight="600" fill="#496476" >·  Echo 关卡图</text>
+<polygon points="473.5,416.6 521.8,416.6 521.8,338.2 473.5,338.2" fill="#dceaf0" stroke="#77929e" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="382.9,326.1 443.3,326.1 443.3,289.9 382.9,289.9" fill="#dceaf0" stroke="#77929e" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="247.1,474.0 343.7,474.0 343.7,383.4 247.1,383.4" fill="#dceaf0" stroke="#77929e" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="672.7,410.6 675.6,410.5 678.6,410.0 681.4,409.3 684.2,408.3 686.9,407.0 689.5,405.5 691.8,403.8 694.0,401.8 696.0,399.6 697.8,397.2 699.3,394.7 700.6,392.0 701.6,389.2 702.3,386.3 702.7,383.4 702.9,380.4 702.7,377.5 702.3,374.5 701.6,371.7 700.6,368.9 699.3,366.2 697.8,363.7 696.0,361.3 694.0,359.1 691.8,357.1 689.5,355.3 686.9,353.8 684.2,352.5 681.4,351.5 678.6,350.8 675.6,350.4 672.7,350.2 669.7,350.4 666.8,350.8 663.9,351.5 661.1,352.5 658.5,353.8 655.9,355.3 653.5,357.1 651.3,359.1 649.4,361.3 647.6,363.7 646.1,366.2 644.8,368.9 643.8,371.7 643.1,374.5 642.6,377.5 642.5,380.4 642.6,383.4 643.1,386.3 643.8,389.2 644.8,392.0 646.1,394.7 647.6,397.2 649.4,399.6 651.3,401.8 653.5,403.8 655.9,405.5 658.5,407.0 661.1,408.3 663.9,409.3 666.8,410.0 669.7,410.5" fill="#dceaf0" stroke="#77929e" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="141.4,208.4 144.4,208.2 147.3,207.8 150.2,207.1 153.0,206.1 155.7,204.8 158.2,203.3 160.6,201.5 162.8,199.5 164.8,197.3 166.5,195.0 168.0,192.4 169.3,189.7 170.3,186.9 171.0,184.1 171.5,181.1 171.6,178.2 171.5,175.2 171.0,172.3 170.3,169.4 169.3,166.6 168.0,164.0 166.5,161.4 164.8,159.0 162.8,156.8 160.6,154.9 158.2,153.1 155.7,151.6 153.0,150.3 150.2,149.3 147.3,148.6 144.4,148.1 141.4,148.0 138.5,148.1 135.5,148.6 132.7,149.3 129.9,150.3 127.2,151.6 124.7,153.1 122.3,154.9 120.1,156.8 118.1,159.0 116.3,161.4 114.8,164.0 113.5,166.6 112.5,169.4 111.8,172.3 111.4,175.2 111.2,178.2 111.4,181.1 111.8,184.1 112.5,186.9 113.5,189.7 114.8,192.4 116.3,195.0 118.1,197.3 120.1,199.5 122.3,201.5 124.7,203.3 127.2,204.8 129.9,206.1 132.7,207.1 135.5,207.8 138.5,208.2" fill="#dceaf0" stroke="#77929e" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="156.5,344.2 180.7,344.2 180.7,211.4 156.5,211.4" fill="#dceaf0" stroke="#77929e" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="93.1,455.9 153.5,455.9 153.5,395.5 93.1,395.5" fill="#dceaf0" stroke="#77929e" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="476.5,356.3 422.1,356.3 422.1,317.0" fill="none" stroke="#83bcb8" stroke-width="18.1" opacity=".83" stroke-linejoin="round"/>
+<polyline points="443.3,356.3 325.6,356.3 325.6,386.5" fill="none" stroke="#83bcb8" stroke-width="18.1" opacity=".83" stroke-linejoin="round"/>
+<polyline points="521.8,380.4 564.0,380.4" fill="none" stroke="#83bcb8" stroke-width="12.1" opacity=".83" stroke-linejoin="round"/>
+<polyline points="564.0,380.4 648.5,380.4" fill="none" stroke="#83bcb8" stroke-width="18.1" opacity=".83" stroke-linejoin="round"/>
+<polyline points="325.6,356.3 144.4,359.3 141.4,193.3" fill="none" stroke="#83bcb8" stroke-width="18.1" opacity=".83" stroke-linejoin="round"/>
+<polyline points="144.4,338.2 144.4,368.4" fill="none" stroke="#83bcb8" stroke-width="18.1" opacity=".83" stroke-linejoin="round"/>
+<polyline points="472.9,347.2 472.9,365.3" fill="none" stroke="#486778" stroke-width="1.2" stroke-linecap="round"/>
+<polyline points="413.1,326.7 431.2,326.7" fill="none" stroke="#486778" stroke-width="1.2" stroke-linecap="round"/>
+<polyline points="316.5,382.8 334.6,382.8" fill="none" stroke="#486778" stroke-width="1.2" stroke-linecap="round"/>
+<polyline points="129.4,214.4 153.5,214.4" fill="none" stroke="#486778" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="289.3" cy="446.8" r="4.0" fill="#ac452e" stroke="#fff" stroke-width="1"/>
+<path d="M72 524v8m0 -4h60.4m0 -4v8" stroke="#486778" stroke-width="1.3" fill="none"/>
+<text x="139.4" y="533.0" font-size="13" font-weight="400" fill="#496476" >10 m</text>
+<text x="327.0" y="535.0" font-size="13" font-weight="400" fill="#637c8b" >图面方向  → +Z   ↓ +X</text>
+<text x="52.0" y="565.0" font-size="13" font-weight="400" fill="#496476" >以房间、连通线与锚点表现结构。门扇、家具、碰撞与运行时导航请对照游戏。</text>
+<text x="798.0" y="158.0" font-size="18" font-weight="700" fill="#17364a" >预制体数据</text>
+<text x="799.0" y="188.0" font-size="14" font-weight="400" fill="#496476" >房间区域</text>
+<text x="1020.0" y="188.0" font-size="16" font-weight="700" fill="#17364a" text-anchor="end">7</text>
+<text x="799.0" y="215.0" font-size="14" font-weight="400" fill="#496476" >走廊</text>
+<text x="1020.0" y="215.0" font-size="16" font-weight="700" fill="#17364a" text-anchor="end">6</text>
+<text x="799.0" y="242.0" font-size="14" font-weight="400" fill="#496476" >门洞标记</text>
+<text x="1020.0" y="242.0" font-size="16" font-weight="700" fill="#17364a" text-anchor="end">0</text>
+<text x="799.0" y="269.0" font-size="14" font-weight="400" fill="#496476" >隔板</text>
+<text x="1020.0" y="269.0" font-size="16" font-weight="700" fill="#17364a" text-anchor="end">4</text>
+<text x="799.0" y="296.0" font-size="14" font-weight="400" fill="#496476" >巡逻锚点</text>
+<text x="1020.0" y="296.0" font-size="16" font-weight="700" fill="#17364a" text-anchor="end">1</text>
+<path d="M798 346h222" stroke="#ccdbe3" stroke-width="1"/>
+<text x="799.0" y="377.0" font-size="13" font-weight="400" fill="#496476" >小尺度房间围绕转折通道</text>
+<text x="799.0" y="399.0" font-size="13" font-weight="400" fill="#496476" >同一电梯用于到达与继续上行</text>
+<text x="799.0" y="443.0" font-size="14" font-weight="700" fill="#17364a" >图例</text>
+<rect x="799" y="457" width="16" height="11" rx="1" fill="#dceaf0" stroke="#77929e"/>
+<text x="820.0" y="467.0" font-size="12" font-weight="400" fill="#496476" >房间</text>
+<rect x="861" y="459" width="15" height="8" rx="1" fill="#83bcb8"/>
+<text x="882.0" y="467.0" font-size="12" font-weight="400" fill="#496476" >通道</text>
+<circle cx="932.0" cy="463.0" r="3.8" fill="#ac452e" stroke="none" stroke-width="0"/>
+<text x="941.0" y="467.0" font-size="12" font-weight="400" fill="#496476" >巡逻锚点</text>
+<path d="M800 483h15" stroke="#486778" stroke-width="2"/>
+<text x="820.0" y="487.0" font-size="12" font-weight="400" fill="#496476" >隔板</text>
+<circle cx="869.0" cy="483.0" r="3.8" fill="#20688d" stroke="none" stroke-width="0"/>
+<text x="882.0" y="487.0" font-size="12" font-weight="400" fill="#496476" >功能锚点</text>
+<circle cx="951.0" cy="483.0" r="3.2" fill="#fff" stroke="#af862e" stroke-width="1.3"/>
+<text x="960.0" y="487.0" font-size="12" font-weight="400" fill="#496476" >门洞</text>
+<text x="1045.0" y="565.0" font-size="12" font-weight="400" fill="#637c8b" text-anchor="end">LevelHome.prefab · b197a75</text>
+</g></svg>

@@ -14,11 +14,13 @@
 | --- | --- |
 | [声呐探索与听觉潜行](design/systems.md) | 玩法循环、声源反馈、敌人状态、参数及验收用例 |
 | [楼层推进与学校关卡](design/levels.md) | 单向电梯主线、学校空间案例、复验清单 |
-| [学校布局原图](media/school-layout.svg) | 按当前学校预制体绘制的房间、通道和巡逻出生锚点 |
+| [主线地图](design/maps.md) | 当前主线全部 8 张，从起始白房间到 Boss |
+| [历史八层地图](design/prototype-maps.md) | 早期原型全部 8 张，含餐厅与雪林 |
+| [实验场景地图](design/experiment-maps.md) | 8 张固定实验布局，含迷宫、声呐大厅与关卡编辑器样例 |
 
-![学校关卡的房间、通道和巡逻出生锚点示意图](media/school-layout.svg)
+![Echo 八张主线地图总览](media/maps/mainline-overview.png)
 
-*学校关卡布局示意。按场景配置重绘，实际门、家具、可通行路线和电梯位置以运行版本为准。*
+[查看 8 张主线地图原图](design/maps.md) · [查看历史版餐厅、雪林和其余楼层](design/prototype-maps.md)
 
 ## 文档参考
 

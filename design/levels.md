@@ -1,6 +1,6 @@
 # Echo 楼层推进与学校关卡
 
-[返回项目](../README.md) · [声呐探索与听觉潜行](systems.md)
+[返回项目](../README.md) · [声呐探索与听觉潜行](systems.md) · [全部主线地图](maps.md) · [历史八层地图](prototype-maps.md)
 
 ## 主线结构
 

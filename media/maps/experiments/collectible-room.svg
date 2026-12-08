@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="488" viewBox="0 0 820 488" role="img" aria-labelledby="title desc">
+<title id="title">拾取测试房</title><desc id="desc">从扫描室围墙与收音机台架坐标重绘</desc>
+<rect width="820" height="488" rx="18" fill="#f5f8fa"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
+<text x="34" y="43" fill="#173344" font-size="24" font-weight="700">拾取测试房</text>
+<text x="35" y="68" fill="#486174" font-size="14">从扫描室围墙与收音机台架坐标重绘</text>
+<rect x="35" y="86" width="750" height="338" rx="12" fill="#fff" stroke="#d7e3ea"/>
+<polygon points="285.39,406.96 291.47,406.96 291.47,103.04 285.39,103.04" fill="#415f72" stroke="#415f72" stroke-width=".45"/>
+<polygon points="288.43,106.08 531.57,106.08 531.57,100.00 288.43,100.00" fill="#415f72" stroke="#415f72" stroke-width=".45"/>
+<polygon points="288.43,410.00 531.57,410.00 531.57,403.92 288.43,403.92" fill="#415f72" stroke="#415f72" stroke-width=".45"/>
+<polygon points="528.53,406.96 534.61,406.96 534.61,103.04 528.53,103.04" fill="#415f72" stroke="#415f72" stroke-width=".45"/>
+<circle cx="410.00" cy="237.68" r="4.8" stroke="#fff" stroke-width="1.1" fill="#36745d"/>
+<circle cx="58" cy="451" r="4.5" fill="#415f72"/><text x="71" y="456" font-size="13" fill="#3c5567">墙体 / 隔板</text>
+<circle cx="175" cy="451" r="4.5" fill="#36745d"/><text x="188" y="456" font-size="13" fill="#3c5567">收音机台架</text>
+<path d="M677 450h60.78m-60.78 -3v6m60.78 -6v6" fill="none" stroke="#456779"/><text x="677" y="470" font-size="12" fill="#3c5567">2 m</text>
+</g></svg>

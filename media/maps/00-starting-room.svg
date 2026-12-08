@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="615" viewBox="0 0 1100 615" role="img" aria-labelledby="title desc">
+<title id="title">Echo 当前主线 / 00 起始白房间</title>
+<desc id="desc">起始白房间的 Unity 预制体布局示意，绘制已序列化的房间、连接、隔板与锚点。</desc>
+<rect width="1100" height="615" fill="#edf3f6"/>
+<rect x="22" y="20" width="1056" height="575" rx="22" fill="#fbfdfe" stroke="#ccdae1"/>
+<defs>
+  <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#e6edf1" stroke-width="1"/></pattern>
+</defs>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
+<rect x="52" y="125" width="692" height="374" rx="12" fill="#f5f9fb" stroke="#dae5eb"/>
+<rect x="53" y="126" width="690" height="372" rx="11" fill="url(#grid)"/>
+<rect x="773" y="125" width="273" height="374" rx="12" fill="#f2f7fa" stroke="#dae5eb"/>
+<text x="53.0" y="51.0" font-size="13" font-weight="650" fill="#496476" >当前主线 / 00</text>
+<text x="52.0" y="99.0" font-size="40" font-weight="700" fill="#17364a" >起始白房间</text>
+<text x="275.0" y="97.0" font-size="19" font-weight="600" fill="#496476" >·  Echo 关卡图</text>
+<polygon points="196.7,474.0 522.7,474.0 522.7,148.0 196.7,148.0" fill="#dceaf0" stroke="#77929e" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="359.7" cy="311.0" r="6" fill="#fff" stroke="#20688d" stroke-width="2"/>
+<circle cx="359.7" cy="311.0" r="2.7" fill="#20688d" stroke="none" stroke-width="0"/>
+<text x="371.7" y="300.0" font-size="13" font-weight="700" fill="#17364a" stroke="#f9fcfd" stroke-width="2.7" paint-order="stroke">玩家起点</text>
+<circle cx="191.8" cy="311.0" r="6" fill="#fff" stroke="#20688d" stroke-width="2"/>
+<circle cx="191.8" cy="311.0" r="2.7" fill="#20688d" stroke="none" stroke-width="0"/>
+<text x="203.8" y="300.0" font-size="13" font-weight="700" fill="#17364a" stroke="#f9fcfd" stroke-width="2.7" paint-order="stroke">开放窗</text>
+<circle cx="604.2" cy="311.0" r="6" fill="#fff" stroke="#20688d" stroke-width="2"/>
+<circle cx="604.2" cy="311.0" r="2.7" fill="#20688d" stroke="none" stroke-width="0"/>
+<text x="616.2" y="333.0" font-size="13" font-weight="700" fill="#17364a" stroke="#f9fcfd" stroke-width="2.7" paint-order="stroke">上行电梯</text>
+<path d="M72 524v8m0 -4h65.2m0 -4v8" stroke="#486778" stroke-width="1.3" fill="none"/>
+<text x="144.2" y="533.0" font-size="13" font-weight="400" fill="#496476" >2 m</text>
+<text x="327.0" y="535.0" font-size="13" font-weight="400" fill="#637c8b" >图面方向  → +Z   ↓ +X</text>
+<text x="52.0" y="565.0" font-size="13" font-weight="400" fill="#496476" >以房间、连通线与锚点表现结构。门扇、家具、碰撞与运行时导航请对照游戏。</text>
+<text x="798.0" y="158.0" font-size="18" font-weight="700" fill="#17364a" >预制体数据</text>
+<text x="799.0" y="188.0" font-size="14" font-weight="400" fill="#496476" >房间区域</text>
+<text x="1020.0" y="188.0" font-size="16" font-weight="700" fill="#17364a" text-anchor="end">1</text>
+<text x="799.0" y="215.0" font-size="14" font-weight="400" fill="#496476" >走廊</text>
+<text x="1020.0" y="215.0" font-size="16" font-weight="700" fill="#17364a" text-anchor="end">0</text>
+<text x="799.0" y="242.0" font-size="14" font-weight="400" fill="#496476" >门洞标记</text>
+<text x="1020.0" y="242.0" font-size="16" font-weight="700" fill="#17364a" text-anchor="end">0</text>
+<text x="799.0" y="269.0" font-size="14" font-weight="400" fill="#496476" >隔板</text>
+<text x="1020.0" y="269.0" font-size="16" font-weight="700" fill="#17364a" text-anchor="end">0</text>
+<text x="799.0" y="296.0" font-size="14" font-weight="400" fill="#496476" >巡逻锚点</text>
+<text x="1020.0" y="296.0" font-size="16" font-weight="700" fill="#17364a" text-anchor="end">0</text>
+<path d="M798 346h222" stroke="#ccdbe3" stroke-width="1"/>
+<text x="799.0" y="377.0" font-size="13" font-weight="400" fill="#496476" >白房间建立移动与交互参照</text>
+<text x="799.0" y="399.0" font-size="13" font-weight="400" fill="#496476" >窗与上行电梯分处两侧</text>
+<text x="799.0" y="443.0" font-size="14" font-weight="700" fill="#17364a" >图例</text>
+<rect x="799" y="457" width="16" height="11" rx="1" fill="#dceaf0" stroke="#77929e"/>
+<text x="820.0" y="467.0" font-size="12" font-weight="400" fill="#496476" >房间</text>
+<rect x="861" y="459" width="15" height="8" rx="1" fill="#83bcb8"/>
+<text x="882.0" y="467.0" font-size="12" font-weight="400" fill="#496476" >通道</text>
+<circle cx="932.0" cy="463.0" r="3.8" fill="#ac452e" stroke="none" stroke-width="0"/>
+<text x="941.0" y="467.0" font-size="12" font-weight="400" fill="#496476" >巡逻锚点</text>
+<path d="M800 483h15" stroke="#486778" stroke-width="2"/>
+<text x="820.0" y="487.0" font-size="12" font-weight="400" fill="#496476" >隔板</text>
+<circle cx="869.0" cy="483.0" r="3.8" fill="#20688d" stroke="none" stroke-width="0"/>
+<text x="882.0" y="487.0" font-size="12" font-weight="400" fill="#496476" >功能锚点</text>
+<circle cx="951.0" cy="483.0" r="3.2" fill="#fff" stroke="#af862e" stroke-width="1.3"/>
+<text x="960.0" y="487.0" font-size="12" font-weight="400" fill="#496476" >门洞</text>
+<text x="1045.0" y="565.0" font-size="12" font-weight="400" fill="#637c8b" text-anchor="end">StartingRoom.prefab · b197a75</text>
+</g></svg>
