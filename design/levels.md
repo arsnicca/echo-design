@@ -1,6 +1,6 @@
 # Echo 楼层推进与学校关卡
 
-[返回项目](../README.md) · [声呐探索与听觉潜行](systems.md) · [全部主线地图](maps.md) · [历史八层地图](prototype-maps.md)
+[返回项目](../README.md) · [声呐探索与听觉潜行](systems.md) · [全部主线地图](maps.md)
 
 ## 主线结构
 
@@ -17,7 +17,7 @@ flowchart LR
     G --> H["07 Boss"]
 ```
 
-早期八层原型按**家 → 学校 → 超市 → 餐厅 → 图书馆 → 医院 → 雪林 → Boss**组织主题。上图使用当前总场景入口与电梯连接，方便读者和项目实际配置对照。 [旧版八层验证](https://github.com/Reyar-Comb/Sound2/blob/main/Docs/EightFloorAdventureVerification.md) · [总场景与主线连接](https://github.com/Reyar-Comb/Sound2/blob/main/Docs/BaiYuTest.md)
+上图按当前总场景的电梯连接绘制。 [总场景与主线连接](https://github.com/Reyar-Comb/Sound2/blob/main/Docs/BaiYuTest.md)
 
 ## 学校关卡拆解
 
@@ -55,4 +55,4 @@ flowchart LR
 - 在学校主廊全程采用游戏内点阵表现，观察玩家能否区分墙面、侧房开口、推进方向和危险方向。重点记录停顿、误入与返工的位置。
 - 以同一个巡逻锚点分别验证直走、等待、侧向投掷三种处理方式。记录敌人是否抵达声源，以及玩家能否解释自己的成功或失误。
 - 用真实玩家角色和楼层道具检查门洞通行、关门运输、到站恢复与出梯空间。检查手持物与轿厢内松散物件跨层后的状态。
-- 从实际入口逐段核对七条连接及 Boss 出入口，确认不会被旧八层原型的动线误导。项目已有针对开场及逐段电梯连接的脚本说明。 [总场景现有验证入口](https://github.com/Reyar-Comb/Sound2/blob/main/Docs/BaiYuTest.md)
+- 从实际入口逐段核对七条电梯连接及 Boss 出入口。项目已有针对开场及逐段电梯连接的脚本说明。 [总场景现有验证入口](https://github.com/Reyar-Comb/Sound2/blob/main/Docs/BaiYuTest.md)

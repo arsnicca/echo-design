@@ -1,6 +1,6 @@
 # Echo 主线地图
 
-[返回项目](../README.md) · [楼层推进与学校关卡](levels.md) · [历史八层地图](prototype-maps.md) · [实验场景地图](experiment-maps.md)
+[返回项目](../README.md) · [楼层推进与学校关卡](levels.md)
 
 按 Unity 总场景的单向电梯顺序展示全部八段空间。平面按关联预制体里的房间、走廊、隔板与部分锚点重绘。手工几何、家具和实际碰撞以场景为准。 [总场景配置](https://github.com/Reyar-Comb/Sound2/blob/b197a75a5c1479daddd6fcac7986235295d479c2/Assets/Scenes/SoundAndShell.unity) · [楼层连接说明](https://github.com/Reyar-Comb/Sound2/blob/b197a75a5c1479daddd6fcac7986235295d479c2/Docs/BaiYuTest.md)
 
